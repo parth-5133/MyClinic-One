@@ -1,0 +1,6 @@
+{
+  "name": "MyClinic One — Medical Practice SaaS",
+  "description": "Premium Medical Practice Management Software for individual doctors, small clinics, and practice staff to handle patients, appointments, medical cases, prescriptions, and billing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
